@@ -4,8 +4,8 @@
   <p><strong>Data Regression, Bioassay &amp; Relative Potency Analysis Platform</strong></p>
 
   <p>
-    <a href="https://github.com/StevoR-IO/CurveMetric-Engine-Releases/releases/latest">
-      <img src="https://img.shields.io/badge/Releases-Latest%20Build-0284c7?style=flat-square&logo=github" alt="Latest Release" />
+    <a href="https://github.com/StevoR-IO/CurveMetric-Engine-Releases/releases">
+      <img src="https://img.shields.io/badge/Release-v1.0.0--beta1-0284c7?style=flat-square&logo=github" alt="Current Release" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%20x64-334155?style=flat-square&logo=windows" alt="Windows x64" />
     <a href="mailto:support@curvemetricengine.com">
@@ -25,12 +25,16 @@ This repository hosts official compiled desktop builds and release notes for **C
 
 ## Downloads
 
+> **Current Release:** **`v1.0.0-beta1`** *(2026-12-01 — Initial Beta Release)*
+> Quantitation, Dose-Response, USP &lt;1034&gt; Relative Potency (PLA/SRA), Enzyme Kinetics, Peak Deconvolution, Microplate Studio, and WYSIWYG PDF Reporting.
+> [**Download on Releases Page →**](https://github.com/StevoR-IO/CurveMetric-Engine-Releases/releases) · [**Full Changelog (`CHANGELOG.md`) →**](./CHANGELOG.md)
+
 | Distribution | Recommended For | Notes |
 |---|---|---|
 | **Windows Installer (`.exe`)** | Most lab &amp; corporate PCs | Per-user install (`%LOCALAPPDATA%\Programs`) — no admin rights required, Start Menu shortcut, `.cme` file association |
 | **Windows Portable (`.zip`)** | Zero-install / USB / restricted networks | Extract anywhere and run `CurveMetricEngine.exe` |
 
-- **Download Latest Release:** [**Releases Page →**](https://github.com/StevoR-IO/CurveMetric-Engine-Releases/releases/latest)
+- **Download Current Release:** [**Releases Page →**](https://github.com/StevoR-IO/CurveMetric-Engine-Releases/releases) · [**Release History (`CHANGELOG.md`) →**](./CHANGELOG.md)
 
 ---
 
